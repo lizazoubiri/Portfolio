@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Liza Zoubiri — Portfolio</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <nav class="nav container">
+        <!-- Logo -->
+        <div class="logo">LZ</div>
+
+        <!-- Menu -->
+        <ul class="menu">
+          <li><a href="#intro">About</a></li>
+          <li><a href="#competences">Skills</a></li>
+          <li><a href="#formations">Education</a></li>
+          <li><a href="#projets">Projects</a></li>
+          <li><a href="#experiences">Experience</a></li>
+          <li><a href="#loisirs">Hobbies</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <!-- Icons -->
+        <div class="nav-icons">
+          <a
+            href="https://www.linkedin.com/in/liza-zoubiri-59159a383/"
+            target="_blank"
+          >
+            <img src="assets/img/icons/linkedin.png" alt="LinkedIn" />
+          </a>
+
+          <!-- French -->
+          <!-- Drapeau Français -->
+          <img
+            src="assets/img/icons/fr.png"
+            alt="Français"
+            class="flag"
+            onclick="switchLang('fr')"
+          />
+
+          <!-- Drapeau Anglais -->
+          <img
+            src="assets/img/icons/en.png"
+            alt="English"
+            class="flag"
+            onclick="switchLang('en')"
+          />
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- INTRO -->
+      <section id="intro" class="hero">
+        <div class="hero-inner container">
+          <div class="hero-text">
+            <h1>Liza Zoubiri</h1>
+            <h2>
+              Computer Science undergraduate (3rd year) at Aix-Marseille
+              University
+            </h2>
+
+            <div class="description">
+              <p>
+                <strong>Passionate</strong> about computer science, I see every
+                project as an opportunity to <strong>learn</strong>,
+                <strong>create</strong>, and <strong>grow</strong>. I am
+                currently seeking an
+                <strong>internship from April 20 to June 19, 2026</strong> in
+                order to apply my skills and contribute to real-world projects.
+              </p>
+              <p>
+                <strong>Determined</strong> and <strong>curious</strong>, I want
+                to bring to your team my <strong>commitment</strong> and
+                <strong>energy</strong>. This portfolio reflects my journey, my
+                projects, and my motivation.
+              </p>
+            </div>
+
+            <a href="assets/cv/Liza_Zoubiri_CV_EN.pdf" class="cv-link"
+              >View my CV</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section id="competences" class="section competences">
+        <div class="container">
+          <h2>Skills</h2>
+          <div class="grid-competences">
+            <div class="col">
+              <h3>Programming Languages</h3>
+              <div class="carousel">
+                <div class="carousel-track" id="langages-track">
+                  <div class="carousel-page">
+                    <div class="icons-grid">
+                      <img src="assets/img/icons/python.svg" alt="Python" />
+                      <img src="assets/img/icons/java.svg" alt="Java" />
+                      <img src="assets/img/icons/c.svg" alt="C" />
+                      <img src="assets/img/icons/cplusplus.svg" alt="C++" />
+                      <img
+                        src="assets/img/icons/html5-original-wordmark.svg"
+                        alt="HTML5"
+                      />
+                      <img src="assets/img/icons/css.svg" alt="CSS" />
+                    </div>
+                  </div>
+                  <div class="carousel-page">
+                    <div class="icons-grid">
+                      <img
+                        src="assets/img/icons/javascript.svg"
+                        alt="JavaScript"
+                      />
+                      <img src="assets/img/icons/sql.svg" alt="SQL" />
+                    </div>
+                  </div>
+                </div>
+                <div class="carousel-controls">
+                  <button
+                    class="carousel-btn left"
+                    onclick="prevPage('langages-track')"
+                  >
+                    ‹
+                  </button>
+                  <button
+                    class="carousel-btn right"
+                    onclick="nextPage('langages-track')"
+                  >
+                    ›
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="col">
+              <h3>Tools</h3>
+              <div class="carousel">
+                <div class="carousel-track" id="outils-track">
+                  <div class="carousel-page">
+                    <div class="icons-grid">
+                      <img src="assets/img/icons/github.svg" alt="GitHub" />
+                      <img src="assets/img/icons/intellij.svg" alt="IntelliJ" />
+                      <img src="assets/img/icons/vscode.svg" alt="VS Code" />
+                      <img
+                        src="assets/img/icons/colab.svg"
+                        alt="Google Colab"
+                      />
+                      <img src="assets/img/icons/sqlite.svg" alt="SQLite" />
+                      <img src="assets/img/icons/oracle.svg" alt="Oracle" />
+                    </div>
+                  </div>
+                  <div class="carousel-page">
+                    <div class="icons-grid">
+                      <img src="assets/img/icons/mysql.svg" alt="MySQL" />
+                      <img src="assets/img/icons/spyder.svg" alt="Spyder" />
+                      <img src="assets/img/icons/canva.svg" alt="Canva" />
+                    </div>
+                  </div>
+                </div>
+                <div class="carousel-controls">
+                  <button
+                    class="carousel-btn left"
+                    onclick="prevPage('outils-track')"
+                  >
+                    ‹
+                  </button>
+                  <button
+                    class="carousel-btn right"
+                    onclick="nextPage('outils-track')"
+                  >
+                    ›
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="col">
+              <h3>Operating Systems</h3>
+              <div class="icons fixed">
+                <img src="assets/img/icons/linux.png" alt="Linux" />
+                <img src="assets/img/icons/windows8.svg" alt="Windows 8" />
+                <img src="assets/img/icons/windows11.svg" alt="Windows 11" />
+              </div>
+
+              <h3>Languages</h3>
+              <div class="icons fixed">
+                <img src="assets/img/icons/fr.png" alt="French" />
+                <img src="assets/img/icons/en.png" alt="English" />
+              </div>
+            </div>
+          </div>
+
+          <div class="soft-skills">
+            <h2>Soft Skills</h2>
+            <div class="soft-grid one-line">
+              <div class="soft-item">🤝 Teamwork</div>
+              <div class="soft-item">🗣 Communication</div>
+              <div class="soft-item">⚡ Adaptability</div>
+              <div class="soft-item">🎯 Organization</div>
+              <div class="soft-item">💡 Creativity</div>
+              <div class="soft-item">⏱ Time management</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- EDUCATION -->
+      <section id="formations" class="formations">
+        <h2 class="titre-formations">Education</h2>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-date">2022</div>
+            <div class="timeline-box">
+              <h3>Scientific Baccalauréat</h3>
+              <hr />
+              <ul>
+                <li>Baccalauréat with honors (<strong>Très Bien</strong>)</li>
+                <li>Advanced knowledge in <strong>mathematics</strong></li>
+                <li>
+                  Strong foundation in <strong>physics and chemistry</strong>
+                </li>
+                <li>
+                  Scientific approach: <strong>logic, rigor, reasoning</strong>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-date">2022–2023</div>
+            <div class="timeline-box">
+              <h3>Polytechnic School of Architecture</h3>
+              <hr />
+              <ul>
+                <li>First year in architecture and urban planning</li>
+                <li>Introduction to <strong>technical drawing</strong></li>
+                <li>Use of <strong>Excel, Word, PowerPoint</strong></li>
+                <li>
+                  Introduction to <strong>general computer science</strong>
+                </li>
+                <li>Development of rigor, creativity, and methodology</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-date">2023–2024</div>
+            <div class="timeline-box">
+              <h3>Bachelor 1 in Computer Science — Aix-Marseille University</h3>
+              <hr />
+              <ul>
+                <li>Science and Computer Science gateway</li>
+                <li><strong>Python</strong> – fundamentals of programming</li>
+                <li>Introduction to <strong>Java</strong></li>
+                <li>Computer systems fundamentals</li>
+                <li>
+                  <strong>Mathematics applied</strong> to computer science
+                </li>
+                <li>Introduction to <strong>Linux/Unix</strong></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-date">2024–2025</div>
+            <div class="timeline-box">
+              <h3>Bachelor 2 in Computer Science — Aix-Marseille University</h3>
+              <hr />
+              <ul>
+                <li>Advanced <strong>Linux/Unix</strong></li>
+                <li>Advanced <strong>Java</strong> programming</li>
+                <li><strong>C programming</strong></li>
+                <li>Web: <strong>HTML, CSS, JavaScript, Flask</strong></li>
+                <li><strong>Databases (SQL)</strong> and relational design</li>
+                <li>
+                  Computer architecture and <strong>ARM7 assembly</strong>
+                </li>
+                <li>Websites and applications</li>
+                <li>Algorithms</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-date">2025–2026</div>
+            <div class="timeline-box">
+              <h3>Bachelor 3 in Computer Science — Aix-Marseille University</h3>
+              <hr />
+              <ul>
+                <li><strong>Ongoing year</strong></li>
+                <li>
+                  <strong>C++</strong>, strengthening in <strong>C</strong> and
+                  <strong>Advanced Java</strong>
+                </li>
+                <li>Algorithms and data structures</li>
+                <li><strong>Operating systems</strong></li>
+                <li>Completion of <strong>university projects</strong></li>
+                <li>
+                  Preparation for an
+                  <strong>internship (April 20 – June 19, 2026)</strong>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- PROJECTS -->
+      <section id="projets" class="projets">
+        <h2 class="titre-projets">Academic Projects</h2>
+
+        <div class="projets-grid">
+          <div class="projet-item" onclick="openModal(1)">
+            <img src="assets/img/projects/projet1.png" alt="Auction platform" />
+            <div class="overlay">Auction platform</div>
+          </div>
+
+          <div class="projet-item" onclick="openModal(2)">
+            <img src="assets/img/projects/projet2.png" alt="Rent estimation" />
+            <div class="overlay">Rent estimation</div>
+          </div>
+
+          <div class="projet-item" onclick="openModal(3)">
+            <img src="assets/img/projects/projet3.jpg" alt="Game of Life" />
+            <div class="overlay">Game of Life</div>
+          </div>
+
+          <div class="projet-item" onclick="openModal(4)">
+            <img
+              src="assets/img/projects/projet-portfolio.png"
+              alt="Portfolio"
+            />
+            <div class="overlay">Personal portfolio</div>
+          </div>
+
+          <div class="projet-item" onclick="openModal(5)">
+            <img src="assets/img/projects/projet5.jpg" alt="Mini-games" />
+            <div class="overlay">Interactive mini-games</div>
+          </div>
+
+          <div class="projet-item" onclick="openModal(6)">
+            <img
+              src="assets/img/projects/projet6.jpg"
+              alt="Statistical algorithms"
+            />
+            <div class="overlay">Statistical algorithms</div>
+          </div>
+
+          <div class="projet-item" onclick="openModal(7)">
+            <img src="assets/img/projects/projet7.jpg" alt="ARM7 assembly" />
+            <div class="overlay">ARM7 assembly</div>
+          </div>
+
+          <div class="projet-item" onclick="openModal(8)">
+            <img src="assets/img/projects/projet8.jpg" alt="Linux work" />
+            <div class="overlay">Linux practice</div>
+          </div>
+
+          <div class="projet-item" onclick="openModal(9)">
+            <img
+              src="assets/img/projects/projet9.png"
+              alt="C card game"
+              loading="lazy"
+            />
+            <div class="overlay">Card game in C</div>
+          </div>
+
+          <div class="projet-item" onclick="openModal(10)">
+            <img
+              src="assets/img/projects/projet10.png"
+              alt="Advanced Java algorithms"
+              loading="lazy"
+            />
+            <div class="overlay">Advanced algorithms</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- MODAL -->
+      <div id="modal" class="popup">
+        <div class="popup-content">
+          <span class="close" onclick="closeModal()">&times;</span>
+          <h2 id="modal-title"></h2>
+          <p id="modal-text"></p>
+        </div>
+      </div>
+
+      <!-- EXPERIENCE -->
+      <section id="experiences" class="experiences">
+        <h2 class="section-title">Experience</h2>
+
+        <div class="experience-slider">
+          <div class="experience-pair active">
+            <div class="experience-item left">
+              <img
+                src="assets/img/experiences/vendeuse.jpg"
+                alt="Saleswoman IKKS"
+              />
+              <div class="exp-text">
+                <h3>Sales Assistant — IKKS Men & Women</h3>
+                <ul>
+                  <li><strong>Customer service</strong> and advice</li>
+                  <li><strong>Cash handling</strong></li>
+                  <li><strong>Merchandising</strong> and stock management</li>
+                  <li><strong>Customer loyalty</strong></li>
+                  <li>
+                    Contribution to store
+                    <strong>organization and visuals</strong>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="experience-item right">
+              <img
+                src="assets/img/experiences/ecommerce.jpg"
+                alt="E-commerce assistant"
+              />
+              <div class="exp-text">
+                <h3>E-commerce Assistant — Boutique La Divine</h3>
+                <ul>
+                  <li><strong>Order management</strong></li>
+                  <li>
+                    Customer support and <strong>delivery tracking</strong>
+                  </li>
+                  <li><strong>Stock verification</strong></li>
+                  <li>
+                    Support in <strong>logistics and online sales</strong>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="experience-pair">
+            <div class="experience-item left">
+              <img
+                src="assets/img/experiences/voyage.jpg"
+                alt="Travel agency assistant"
+              />
+              <div class="exp-text">
+                <h3>Travel Agency Assistant — AMS Voyage</h3>
+                <ul>
+                  <li><strong>Customer advice</strong> on destinations</li>
+                  <li><strong>Booking management</strong> and organization</li>
+                  <li>
+                    Preparation and <strong>administrative follow-up</strong>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="experience-item right">
+              <img
+                src="assets/img/experiences/architecture.jpg"
+                alt="Architecture office"
+              />
+              <div class="exp-text">
+                <h3>Architecture Office — Zoubiri</h3>
+                <ul>
+                  <li>Preparation of <strong>technical documents</strong></li>
+                  <li>Support in <strong>plans and models</strong></li>
+                  <li><strong>Administrative follow-up</strong> of projects</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="experience-pair">
+            <div class="experience-item left">
+              <img
+                src="assets/img/experiences/medical.jpg"
+                alt="Medical secretary"
+              />
+              <div class="exp-text">
+                <h3>Medical Secretary — Dr. Kaddour</h3>
+                <ul>
+                  <li>
+                    <strong>Patient reception</strong> and call management
+                  </li>
+                  <li>Organization of <strong>appointments</strong></li>
+                  <li>
+                    <strong>Administrative filing</strong> and records
+                    management
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="experience-item right">
+              <img src="assets/img/experiences/tutorat.jpg" alt="Tutoring" />
+              <div class="exp-text">
+                <h3>Tutoring in Mathematics, Physics and French</h3>
+                <ul>
+                  <li><strong>Personalized tutoring</strong></li>
+                  <li>Explanation of <strong>fundamental concepts</strong></li>
+                  <li>Help with <strong>exam preparation</strong></li>
+                  <li><strong>Encouraging autonomy</strong> and confidence</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="exp-nav">
+          <span class="prev">&#10094;</span>
+          <span class="next">&#10095;</span>
+        </div>
+      </section>
+
+      <!-- HOBBIES -->
+      <section id="loisirs" class="loisirs">
+        <h2 class="section-title">Hobbies</h2>
+        <div class="loisirs-grid">
+          <div class="loisir-item">
+            <img src="assets/img/loisirs/photographie.jpg" alt="Photography" />
+            <div class="caption">Photography</div>
+          </div>
+
+          <div class="loisir-item">
+            <img src="assets/img/loisirs/mode.jpg" alt="Fashion" />
+            <div class="caption">Fashion</div>
+          </div>
+
+          <div class="loisir-item">
+            <img src="assets/img/loisirs/voyage.jpg" alt="Travel" />
+            <div class="caption">Travel</div>
+          </div>
+
+          <div class="loisir-item">
+            <img
+              src="assets/img/loisirs/curiosite.jpg"
+              alt="Digital curiosity"
+            />
+            <div class="caption">Digital curiosity</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="contact-section">
+        <h2 class="section-title">Contact</h2>
+
+        <div class="contact-container">
+          <div class="contact-left">
+            <img
+              src="assets/img/profile/contact.jpg"
+              alt="Photo Liza Zoubiri"
+              class="contact-photo"
+            />
+          </div>
+
+          <div class="contact-right">
+            <p>
+              <i class="fas fa-phone"></i> <span class="label">Phone:</span>
+              <a href="tel:+33789426678">+33 7 89 42 66 78</a>
+            </p>
+            <p>
+              <i class="fas fa-envelope"></i> <span class="label">Email:</span>
+              <a href="mailto:zoubiriliza@gmail.com">zoubiriliza@gmail.com</a>
+            </p>
+            <p>
+              <i class="fab fa-linkedin"></i>
+              <span class="label">LinkedIn:</span>
+              <a
+                href="https://www.linkedin.com/in/liza-zoubiri-59159a383/"
+                target="_blank"
+                >Liza Zoubiri</a
+              >
+            </p>
+            <p>
+              <i class="fas fa-map-marker-alt"></i>
+              <span class="label">Location:</span>
+              <a
+                href="https://www.google.com/maps/place/Aix-en-Provence"
+                target="_blank"
+                >Aix-en-Provence</a
+              >
+            </p>
+            <p class="open-opps">
+              Open to professional opportunities throughout France
+            </p>
+            <a
+              href="assets/cv/Liza_Zoubiri_CV_EN.pdf"
+              class="btn-primary"
+              target="_blank"
+              >📄 Download my CV</a
+            >
+          </div>
+        </div>
+
+        <div class="contact-message">
+          <p>
+            <strong
+              >I hope this portfolio gave you a clear overview of my passion and
+              dedication for computer science.</strong
+            >
+          </p>
+          <p>
+            <strong
+              >Every project has been an opportunity to learn, improve, and give
+              the best of myself.</strong
+            >
+          </p>
+          <p>
+            <strong
+              >I would be delighted to discuss your needs and projects with
+              you.</strong
+            >
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <small
+          >© <span id="year"></span> Liza Zoubiri. All rights reserved.</small
+        >
+      </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+    <script>
+      function switchLang(lang) {
+        const hash = window.location.hash; // récupère la section actuelle (#intro, #competences...)
+
+        if (lang === "fr") {
+          window.location.href = "index.html" + hash;
+        } else if (lang === "en") {
+          window.location.href = "index-en.html" + hash;
+        }
+      }
+
+      // Quand la page charge, si une ancre existe (#contact, etc.)
+      window.addEventListener("load", () => {
+        if (window.location.hash) {
+          const target = document.querySelector(window.location.hash);
+          if (target) {
+            target.scrollIntoView({ behavior: "instant" }); // va direct sans animation
+          }
+        }
+      });
+    </script>
+  </body>
+</html>
